@@ -32,11 +32,11 @@ This outperforms keyword search, especially when synonyms or paraphrasing are in
 
 # Good Targetted Outcome
 
-    More relevant ranking?
+*    More relevant ranking?
 
-   Semantic understanding?
+*    Semantic understanding?
 
-    Personalization?
+*    Personalization?
 
-    Or just improving lexical search accuracy?”
+*    just improving lexical search accuracy?
 
