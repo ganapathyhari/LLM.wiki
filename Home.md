@@ -1,12 +1,12 @@
 # Good Problem Framing
 
-*     “Improve our document search.”
+*  Improve our document search
 
-*     “Replace keyword search with semantic search.”
+*  Replace keyword search with semantic search
 
-*     “Given logs / pages / comments, build a ranking function.”
+*  Given logs / pages / comments, build a ranking function
 
-*     “Build a simple semantic index.”
+*   Build a simple semantic index
 
 
 # Token → Embedding → Similarity
