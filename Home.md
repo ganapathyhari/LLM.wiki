@@ -13,7 +13,7 @@
 
   The core pipeline looks like this:
 
-Tokenization – break text into tokens
+****Tokenization**** – break text into tokens
 
 This is how LLMs interpret meaning at the subword level.
 
